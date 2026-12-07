@@ -1,4 +1,4 @@
-# Sudh Desi — Automated Product Catalogue Updater
+#  Automated Product Catalogue Updater
 
 An automated Python & Excel pipeline for updating the **Sudh Desi** e-commerce product catalogue from incoming farmer delivery spreadsheets—safely matching bilingual product names and pack sizes, updating prices and stock quantities, and generating a full reconciliation report.
 
